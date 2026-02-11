@@ -1,0 +1,4 @@
+id001|Juan Solis|Computacion
+id002|Maria Perez|Administracion
+id003|Luis Rojas|Matematica
+id004|luisa|Matematica
